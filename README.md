@@ -8,7 +8,7 @@ levels and the runbooks.**
 **Demo video:** [a walk through the production and handoff documents](https://vamsialla.com/projects/production-and-handoff.html#demo)
 (AI-narrated, for Stages 4 and 5). It was made before this page, so it does not show it.
 
-**Live app:** not online yet.
+**Live app:** [Handoff Results Explorer](https://stage5-client-handoff-explorer.streamlit.app/) (free hosting: may take about 30 seconds to wake). It is read-only and calls no model.
 
 ## At a glance
 
