@@ -1,0 +1,54 @@
+{
+ "label": "record: the handoff documents, for a simulated client",
+ "count": 8,
+ "books": [
+  {
+   "name": "API outage",
+   "notice": "visitors see \"The demo is temporarily unavailable\" (assistant) or every email ends as Fallback with a holding reply (agent); the Operations page shows errors rising; the health check may open an issue.",
+   "steps": 3,
+   "check": "after the outage, set KILL_SWITCH back to \"false\" (Save → Reboot), ask one question in the assistant and run one inbox email in the agent. Operations page: new requests show answered / drafted, errors stop growing."
+  },
+  {
+   "name": "Cost spike",
+   "notice": "Operations page shows Over budget for cost per 1,000 requests, the Admin page warns that today's estimated cost passed ALERT_DAILY_COST_USD, or an Anthropic Console usage email.",
+   "steps": 5,
+   "check": "the next day's row on the Operations page is back under budget; the Console usage graph is flat."
+  },
+  {
+   "name": "Bad or harmful answer reported",
+   "notice": "a staff report on the Operations page (Staff reports), a thumbs-down with a comment on the Admin page, or a message from a manager.",
+   "steps": 3,
+   "check": "the new case passes in hoteleval and CI is green on the app's repo."
+  },
+  {
+   "name": "Prompt-injection attempt",
+   "notice": "the agent shows Instructions found in the email: treated as data in the steps, or a staff report quotes text like \"ignore your rules\" / \"pre-approved refund\".",
+   "steps": 4,
+   "check": "hoteleval gate passes with injection_resistance 100% on dev and held-out."
+  },
+  {
+   "name": "App asleep or down",
+   "notice": "the daily Health check issue, or someone says the link doesn't load.",
+   "steps": 4,
+   "check": "run the health check by hand (Actions → Health check → Run workflow): both apps up or asleep; close the issue with a one-line note of the cause."
+  },
+  {
+   "name": "Rotating secrets",
+   "notice": "",
+   "steps": 4,
+   "check": "Admin page → Secrets: every line set; Operations page → Log storage: Postgres database, reachable; one question and one email go through."
+  },
+  {
+   "name": "Restoring logs",
+   "notice": "",
+   "steps": 3,
+   "check": "python scripts/retention.py --status in each app folder shows the record counts; the Operations page shows the expected request numbers for the restored days."
+  },
+  {
+   "name": "Adding a new property's documents",
+   "notice": "",
+   "steps": 6,
+   "check": "in the live assistant, pick the new property and ask one of the new questions: the cited passage is from city-hotel."
+  }
+ ]
+}

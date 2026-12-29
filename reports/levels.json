@@ -1,0 +1,73 @@
+{
+ "label": "measured: Claude Haiku 5.5 on synthetic cases, 3 runs each",
+ "targets": [
+  {
+   "Objective": "Availability",
+   "Assistant (Project 1)": "no \"down\" result on the daily check, 30 days running",
+   "Agent (Project 2)": "same",
+   "Measured by": "daily Health check Action (health_check.py): up / asleep / starting / down",
+   "Alerted by": "GitHub issue health-alert when an app is down",
+   "Client deployment": "always-on hosting (Docker image), 1-minute uptime checks, paging"
+  },
+  {
+   "Objective": "p95 latency (full answer / whole agent run)",
+   "Assistant (Project 1)": "≤ 4.0 s",
+   "Agent (Project 2)": "≤ 12.0 s",
+   "Measured by": "request log → Operations page; eval harness on every CI run",
+   "Alerted by": "Operations page Over budget; CI gate fails",
+   "Client deployment": "same budgets, measured per hour"
+  },
+  {
+   "Objective": "Cost per 1,000 requests",
+   "Assistant (Project 1)": "≤ $0.50",
+   "Agent (Project 2)": "≤ $2.00",
+   "Measured by": "tokens × prices in the request log; harness on every CI run",
+   "Alerted by": "Operations page; Admin daily-cost warning (ALERT_DAILY_COST_USD); CI gate",
+   "Client deployment": "plus the Anthropic monthly spending limit as a hard stop"
+  },
+  {
+   "Objective": "Error rate (per day, ≥ 5 requests)",
+   "Assistant (Project 1)": "≤ 20% alert, ≤ 2% target",
+   "Agent (Project 2)": "same",
+   "Measured by": "request log outcomes",
+   "Alerted by": "Health check issue (with HEALTH_DATABASE_URL); Admin warning",
+   "Client deployment": "per-hour alerting"
+  },
+  {
+   "Objective": "Quality",
+   "Assistant (Project 1)": "hard gates 100%, floors, no stable flips",
+   "Agent (Project 2)": "same",
+   "Measured by": "hoteleval gate in each repo's CI",
+   "Alerted by": "CI fails; no merge",
+   "Client deployment": "plus monthly re-runs on fresh real questions"
+  }
+ ],
+ "measured": {
+  "hotel-ops-assistant": {
+   "name": "Policy assistant",
+   "run": "p1-v1.6.0-2026-10-15",
+   "got": {
+    "p95_s": 2.9319066249998285,
+    "cost_per_1000": 0.17855000000000001
+   },
+   "limits": {
+    "p95_s": 4.0,
+    "cost_per_1000": 0.5
+   },
+   "met": true
+  },
+  "guest-request-agent": {
+   "name": "Email agent",
+   "run": "p2-v1.1.0-2026-10-15",
+   "got": {
+    "p95_s": 8.32545,
+    "cost_per_1000": 1.2389008333333333
+   },
+   "limits": {
+    "p95_s": 12.0,
+    "cost_per_1000": 2.0
+   },
+   "met": true
+  }
+ }
+}

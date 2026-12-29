@@ -1,0 +1,1315 @@
+{
+ "exported": "2026-12-28",
+ "workflow": "hotel-ai-handoff, Health check",
+ "checks": [
+  {
+   "run": 38820642810,
+   "event": "workflow_dispatch",
+   "at": "2026-10-15T22:58:22Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": null,
+     "errors_24h": null
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": null,
+     "errors_24h": null
+    }
+   }
+  },
+  {
+   "run": 38911732625,
+   "event": "schedule",
+   "at": "2026-10-16T13:56:13Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": null,
+     "errors_24h": null
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": null,
+     "errors_24h": null
+    }
+   }
+  },
+  {
+   "run": 39037881215,
+   "event": "schedule",
+   "at": "2026-10-17T13:45:33Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": 2,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": 1,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 39132910244,
+   "event": "schedule",
+   "at": "2026-10-18T13:45:03Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 39265394235,
+   "event": "schedule",
+   "at": "2026-10-19T14:02:40Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 39435038834,
+   "event": "schedule",
+   "at": "2026-10-20T13:58:15Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 39612577385,
+   "event": "schedule",
+   "at": "2026-10-21T13:57:40Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 39791719552,
+   "event": "schedule",
+   "at": "2026-10-22T13:58:52Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 39965559900,
+   "event": "schedule",
+   "at": "2026-10-23T13:57:42Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": 1,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 40099613256,
+   "event": "schedule",
+   "at": "2026-10-24T13:46:51Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 40199235788,
+   "event": "schedule",
+   "at": "2026-10-25T13:47:35Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 10,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 4,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 40347529126,
+   "event": "schedule",
+   "at": "2026-10-26T15:15:28Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 40518062933,
+   "event": "schedule",
+   "at": "2026-10-27T14:07:08Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 40703752161,
+   "event": "schedule",
+   "at": "2026-10-28T14:13:01Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 40740435967,
+   "event": "workflow_dispatch",
+   "at": "2026-10-28T17:56:27Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 40759216321,
+   "event": "workflow_dispatch",
+   "at": "2026-10-28T19:59:26Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 40759595248,
+   "event": "workflow_dispatch",
+   "at": "2026-10-28T20:01:53Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 1,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 1,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 40889938181,
+   "event": "schedule",
+   "at": "2026-10-29T14:17:06Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 1,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 1,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 41070038728,
+   "event": "schedule",
+   "at": "2026-10-30T14:14:02Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 41207872956,
+   "event": "schedule",
+   "at": "2026-10-31T13:57:15Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 41313856956,
+   "event": "schedule",
+   "at": "2026-11-01T13:58:51Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 41462389433,
+   "event": "schedule",
+   "at": "2026-11-02T14:29:11Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 41653725149,
+   "event": "schedule",
+   "at": "2026-11-03T14:26:36Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 41847878934,
+   "event": "schedule",
+   "at": "2026-11-04T14:28:20Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 42045374576,
+   "event": "schedule",
+   "at": "2026-11-05T14:28:39Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 42234147774,
+   "event": "schedule",
+   "at": "2026-11-06T14:27:56Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 42379699872,
+   "event": "schedule",
+   "at": "2026-11-07T14:02:26Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 42509824233,
+   "event": "schedule",
+   "at": "2026-11-08T18:24:05Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 42716925823,
+   "event": "schedule",
+   "at": "2026-11-09T23:01:10Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 42895796635,
+   "event": "schedule",
+   "at": "2026-11-10T20:29:33Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 43094597417,
+   "event": "schedule",
+   "at": "2026-11-11T20:14:15Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 43304979850,
+   "event": "schedule",
+   "at": "2026-11-12T20:54:50Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 43502211668,
+   "event": "schedule",
+   "at": "2026-11-13T20:30:41Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 43628409880,
+   "event": "schedule",
+   "at": "2026-11-14T18:45:53Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 43752255674,
+   "event": "schedule",
+   "at": "2026-11-15T19:24:33Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 43974666010,
+   "event": "schedule",
+   "at": "2026-11-16T22:55:49Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 44183794088,
+   "event": "schedule",
+   "at": "2026-11-17T21:49:24Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 44401821901,
+   "event": "schedule",
+   "at": "2026-11-18T21:28:25Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 44620904458,
+   "event": "schedule",
+   "at": "2026-11-19T21:39:08Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 44818706458,
+   "event": "schedule",
+   "at": "2026-11-20T21:15:31Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 44944731164,
+   "event": "schedule",
+   "at": "2026-11-21T20:09:10Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 45066159359,
+   "event": "schedule",
+   "at": "2026-11-22T20:23:22Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 45301611307,
+   "event": "schedule",
+   "at": "2026-11-24T00:59:55Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 45506735965,
+   "event": "schedule",
+   "at": "2026-11-24T23:04:29Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 45714715811,
+   "event": "schedule",
+   "at": "2026-11-25T22:36:43Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 45904669141,
+   "event": "schedule",
+   "at": "2026-11-26T22:25:10Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 46074398816,
+   "event": "schedule",
+   "at": "2026-11-27T22:05:05Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 46189370591,
+   "event": "schedule",
+   "at": "2026-11-28T21:01:00Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 46311682107,
+   "event": "schedule",
+   "at": "2026-11-29T21:21:22Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 46572162097,
+   "event": "schedule",
+   "at": "2026-12-01T03:56:38Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 46875392256,
+   "event": "schedule",
+   "at": "2026-12-02T11:51:53Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 47144462822,
+   "event": "schedule",
+   "at": "2026-12-03T15:55:46Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "asleep",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 47429356433,
+   "event": "schedule",
+   "at": "2026-12-04T21:30:59Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 47570581148,
+   "event": "schedule",
+   "at": "2026-12-05T21:20:12Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 47703354052,
+   "event": "schedule",
+   "at": "2026-12-06T21:21:13Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 47975529971,
+   "event": "schedule",
+   "at": "2026-12-08T03:01:45Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 48193480970,
+   "event": "schedule",
+   "at": "2026-12-09T00:09:48Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 48470750198,
+   "event": "schedule",
+   "at": "2026-12-10T04:16:47Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 48730047249,
+   "event": "schedule",
+   "at": "2026-12-11T06:39:43Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 48942462351,
+   "event": "schedule",
+   "at": "2026-12-12T06:36:32Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 49070755746,
+   "event": "schedule",
+   "at": "2026-12-13T05:16:03Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 49212355022,
+   "event": "schedule",
+   "at": "2026-12-14T04:26:51Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 49523223697,
+   "event": "schedule",
+   "at": "2026-12-15T10:52:39Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 49736651516,
+   "event": "schedule",
+   "at": "2026-12-16T06:38:42Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 49913408513,
+   "event": "schedule",
+   "at": "2026-12-16T21:49:24Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 50126626318,
+   "event": "schedule",
+   "at": "2026-12-17T18:29:31Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 50357575023,
+   "event": "schedule",
+   "at": "2026-12-18T18:11:04Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 50518747768,
+   "event": "schedule",
+   "at": "2026-12-19T17:41:19Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 50659092105,
+   "event": "schedule",
+   "at": "2026-12-20T17:49:51Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 50906052148,
+   "event": "schedule",
+   "at": "2026-12-21T21:42:41Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 51155148717,
+   "event": "schedule",
+   "at": "2026-12-22T19:56:33Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 51420899742,
+   "event": "schedule",
+   "at": "2026-12-23T19:37:42Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 51653781149,
+   "event": "schedule",
+   "at": "2026-12-24T19:34:05Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 51835708460,
+   "event": "schedule",
+   "at": "2026-12-25T19:21:35Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 51987740255,
+   "event": "schedule",
+   "at": "2026-12-26T18:10:46Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 0,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 52052562094,
+   "event": "workflow_dispatch",
+   "at": "2026-12-27T03:46:33Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 1,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 1,
+     "errors_24h": 0
+    }
+   }
+  },
+  {
+   "run": 52152683610,
+   "event": "schedule",
+   "at": "2026-12-27T18:30:00Z",
+   "apps": {
+    "hotel-ops-assistant": {
+     "state": "up",
+     "requests_24h": 1,
+     "errors_24h": 0
+    },
+    "guest-request-agent": {
+     "state": "up",
+     "requests_24h": 1,
+     "errors_24h": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+# What a host installs for the explorer. Pinned with ~= (patch updates only).
+streamlit~=1.68.0

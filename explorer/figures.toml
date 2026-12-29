@@ -1,0 +1,127 @@
+# Every headline figure, with the saved file and field it is read from. `expect` is the published value.
+# The app shows the stored one, and a test fails if they differ.
+
+tabs = ["Is it ready?", "Is it up?", "Service levels", "Do the apps answer?", "Runbooks", "Evidence"]
+
+[groups]
+top = "Is it ready?"
+health = "Is it up?"
+levels = "Service levels"
+demo = "Do the apps answer?"
+books = "Runbooks"
+
+[[figure]]
+id = "ready"
+group = "top"
+label = "Checklist items done"
+file = "reports/checklist.json"
+fields = ["done", "total"]
+show = "{} of {}"
+expect = "19 of 22"
+note = "The three open ones need the owner's own passwords and accounts."
+
+[[figure]]
+id = "down"
+group = "top"
+label = "Times an app was down"
+file = "reports/health.json"
+fields = ["states/down", "answers"]
+show = "{} of {}"
+expect = "0 of 154"
+note = "One look a day. A short outage between two looks would not show."
+
+[[figure]]
+id = "answered"
+group = "top"
+label = "Live apps that answered"
+file = "reports/demo_check.json"
+fields = ["answered", "asked"]
+show = "{} of {}"
+expect = "5 of 5"
+note = "One question each, on December 27, 2026."
+
+[[figure]]
+id = "checks"
+group = "health"
+label = "Checks of both apps"
+file = "reports/health.json"
+fields = ["checks", "on_schedule"]
+show = "{}, {} on schedule"
+expect = "77, 72 on schedule"
+
+[[figure]]
+id = "up"
+group = "health"
+label = "Up"
+file = "reports/health.json"
+fields = ["states/up", "answers"]
+show = "{} of {}"
+expect = "134 of 154"
+
+[[figure]]
+id = "asleep"
+group = "health"
+label = "Asleep"
+file = "reports/health.json"
+fields = ["states/asleep", "answers"]
+show = "{} of {}"
+expect = "20 of 154"
+note = "Free hosting sleeps without visitors. A visitor then waits about a minute. The check does not count this as down."
+
+[[figure]]
+id = "judged"
+group = "health"
+label = "Times there was enough traffic to judge the error rate"
+file = "reports/health.json"
+fields = ["error_rate_judged", "error_rate_answers"]
+show = "{} of {}"
+expect = "1 of 150"
+note = "It needs 5 requests in a day. So the error-rate goal is hardly tested."
+
+[[figure]]
+id = "assistant-p95"
+group = "levels"
+label = "Policy assistant: 95 of 100 answers are faster than"
+file = "reports/levels.json"
+fields = ["measured/hotel-ops-assistant/got/p95_s"]
+fmt = "seconds"
+expect = "2.93 s"
+note = "The limit is 4 s."
+
+[[figure]]
+id = "agent-p95"
+group = "levels"
+label = "Email agent: 95 of 100 runs are faster than"
+file = "reports/levels.json"
+fields = ["measured/guest-request-agent/got/p95_s"]
+fmt = "seconds"
+expect = "8.33 s"
+note = "The limit is 12 s."
+
+[[figure]]
+id = "assistant-cost"
+group = "levels"
+label = "Policy assistant: cost for 1,000 questions"
+file = "reports/levels.json"
+fields = ["measured/hotel-ops-assistant/got/cost_per_1000"]
+fmt = "cents"
+expect = "$0.18"
+note = "The limit is $0.50."
+
+[[figure]]
+id = "agent-cost"
+group = "levels"
+label = "Email agent: cost for 1,000 emails"
+file = "reports/levels.json"
+fields = ["measured/guest-request-agent/got/cost_per_1000"]
+fmt = "cents"
+expect = "$1.24"
+note = "The limit is $2.00."
+
+[[figure]]
+id = "runbooks"
+group = "books"
+label = "Runbooks"
+file = "reports/runbooks.json"
+fields = ["count"]
+expect = "8"

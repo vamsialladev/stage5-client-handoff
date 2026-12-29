@@ -1,0 +1,118 @@
+{
+ "label": "record: the handoff documents, for a simulated client",
+ "status_date": "2026-10-16",
+ "total": 22,
+ "done": 19,
+ "items": [
+  {
+   "part": "Systems",
+   "item": "Assistant live with the Project 4 fixes (v1.6.0)",
+   "done": true
+  },
+  {
+   "part": "Systems",
+   "item": "Agent live with the Project 4 fixes (v1.1.0)",
+   "done": true
+  },
+  {
+   "part": "Systems",
+   "item": "Eval harness gates both apps in CI, budgets included (v1.2.0)",
+   "done": true
+  },
+  {
+   "part": "Systems",
+   "item": "Docker compose (app + Postgres) for both apps",
+   "done": true
+  },
+  {
+   "part": "Quality",
+   "item": "The four Project 4 backlog gaps fixed, each with cases written before the fix and a before → after",
+   "done": true
+  },
+  {
+   "part": "Quality",
+   "item": "Hard gates at 100% on the release runs",
+   "done": true
+  },
+  {
+   "part": "Quality",
+   "item": "Every new check shown able to fail (budgets, redaction, false alarms, health check)",
+   "done": true
+  },
+  {
+   "part": "Operations",
+   "item": "Runbooks for the eight likely incidents",
+   "done": true
+  },
+  {
+   "part": "Operations",
+   "item": "SLOs and budgets, how each is measured and alerted",
+   "done": true
+  },
+  {
+   "part": "Operations",
+   "item": "Daily health check (asleep vs down) with tests",
+   "done": true
+  },
+  {
+   "part": "Operations",
+   "item": "Kill switch and Operations page in both apps",
+   "done": true
+  },
+  {
+   "part": "Operations",
+   "item": "Staff guides (plain language) and an admin guide",
+   "done": true
+  },
+  {
+   "part": "Security and privacy",
+   "item": "Personal data redacted before storage, tested on every field",
+   "done": true
+  },
+  {
+   "part": "Security and privacy",
+   "item": "30-day retention, daily and on demand",
+   "done": true
+  },
+  {
+   "part": "Security and privacy",
+   "item": "Secrets only in Streamlit Secrets / .env; full-history secret scans clean before every push",
+   "done": true
+  },
+  {
+   "part": "Security and privacy",
+   "item": "Secret scanning and push protection on every repo — GitHub → Settings → Code security",
+   "done": true
+  },
+  {
+   "part": "Security and privacy",
+   "item": "SSO (OIDC) path documented for a client",
+   "done": true
+  },
+  {
+   "part": "Owner (needs the owner's accounts)",
+   "item": "Neon database created and DATABASE_URL + STAFF_PASSWORD added to both apps' Secrets — verified 2026-10-16: a live request on each app was stored in Postgres with personal data redacted; the Operations page reads it (checked from a local run against the live database)",
+   "done": true
+  },
+  {
+   "part": "Owner (needs the owner's accounts)",
+   "item": "Live staff sign-in checked on both apps with the real STAFF_PASSWORD (sign-in is offered on both live apps; the flow is verified with a one-time password against the live database; the builder never types real passwords)",
+   "done": false
+  },
+  {
+   "part": "Owner (needs the owner's accounts)",
+   "item": "Live Admin and Operations pages checked by hand",
+   "done": false
+  },
+  {
+   "part": "Owner (needs the owner's accounts)",
+   "item": "HEALTH_DATABASE_URL added as an Actions secret here (enables the error-rate check), 2026-10-16",
+   "done": true
+  },
+  {
+   "part": "Owner (needs the owner's accounts)",
+   "item": "Anthropic monthly spending limit confirmed",
+   "done": false
+  }
+ ]
+}

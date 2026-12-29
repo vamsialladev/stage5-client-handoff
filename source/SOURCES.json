@@ -1,0 +1,58 @@
+{
+ "files": [
+  {
+   "file": "source/health-history.json",
+   "from": "https://github.com/vamsialladev/hotel-ai-handoff/actions/workflows/health-check.yml",
+   "version": "2026-12-28",
+   "sha256": "59d444ac3ae918832b0e7f40900307f382d1572aff75ee634b60a97b629fd6e1"
+  },
+  {
+   "file": "source/HANDOFF_CHECKLIST.md",
+   "from": "https://github.com/vamsialladev/hotel-ai-handoff/blob/e705ebe8a83d3c22bbecfcae53acbaeeba106fd4/docs/HANDOFF_CHECKLIST.md",
+   "version": "e705ebe8a83d3c22bbecfcae53acbaeeba106fd4",
+   "sha256": "35f079d95381f410183d70e7b3f5a268f7b9323bf8087382a7b7b6118e78b25f"
+  },
+  {
+   "file": "source/RUNBOOKS.md",
+   "from": "https://github.com/vamsialladev/hotel-ai-handoff/blob/e705ebe8a83d3c22bbecfcae53acbaeeba106fd4/docs/RUNBOOKS.md",
+   "version": "e705ebe8a83d3c22bbecfcae53acbaeeba106fd4",
+   "sha256": "95a5ad14578b3fd234699ce591ae30dadaba45f2fbf787495671d4f4a41b609a"
+  },
+  {
+   "file": "source/SLOS.md",
+   "from": "https://github.com/vamsialladev/hotel-ai-handoff/blob/e705ebe8a83d3c22bbecfcae53acbaeeba106fd4/docs/SLOS.md",
+   "version": "e705ebe8a83d3c22bbecfcae53acbaeeba106fd4",
+   "sha256": "cda3d5c24dc4950bc886c1c10e1b245e3a53b58e0220ef0d06ec44cf6b683869"
+  },
+  {
+   "file": "source/demo-check-report.md",
+   "from": "https://github.com/vamsialladev/hotel-ai-handoff/blob/e705ebe8a83d3c22bbecfcae53acbaeeba106fd4/reports/demo-check/real/report.md",
+   "version": "e705ebe8a83d3c22bbecfcae53acbaeeba106fd4",
+   "sha256": "4b0b0d5bbf2fe36873c8f524acdca4a3d664b028f2d37041648a2113e0074e49"
+  },
+  {
+   "file": "source/demo-check-CHECKED.md",
+   "from": "https://github.com/vamsialladev/hotel-ai-handoff/blob/e705ebe8a83d3c22bbecfcae53acbaeeba106fd4/reports/demo-check/CHECKED.md",
+   "version": "e705ebe8a83d3c22bbecfcae53acbaeeba106fd4",
+   "sha256": "57239cc6d3ac8f3e5fa95e43a2f2a410723798c022149ea8972fcb9a811dda0e"
+  },
+  {
+   "file": "source/p1-v1.6.0-2026-10-15.json",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/reports/p1-v1.6.0-2026-10-15.json",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "fd9b8f85484b6945932bc6b043adaea241e53253077359c9b47f568ff39e5789"
+  },
+  {
+   "file": "source/p2-v1.1.0-2026-10-15.json",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/reports/p2-v1.1.0-2026-10-15.json",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "59d96700283362fbea4d34618eef40d11e401435aa58b716f0ccdd92a9a46176"
+  },
+  {
+   "file": "source/gates.toml",
+   "from": "https://github.com/vamsialladev/eval-harness/blob/0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad/src/hoteleval/data/gates.toml",
+   "version": "0a7e1ed27941e0d73ca5c93a747aa5ffad8663ad",
+   "sha256": "735b4f33e3eb4f7aecda3ae68a3084b8209259de72d0e37cdd8669c60d061eae"
+  }
+ ]
+}
